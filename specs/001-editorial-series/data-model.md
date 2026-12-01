@@ -24,6 +24,8 @@
 - Palavras-chave secundárias.
 - Lista de H2.
 - Exemplos prioritários.
+- Itens incluídos e omitidos da pauta, com justificativa para omissões.
+- Restrições específicas por artigo, aplicáveis conforme o tema escolhido.
 - Decisão de imagem e justificativa.
 - Dados da imagem, quando aplicável.
 - Estado: rascunho, aprovado ou produção concluída.
@@ -32,15 +34,33 @@
 
 Mudanças substanciais retornam o planejamento a `rascunho` e exigem nova aprovação.
 
+### Restrições editoriais por artigo
+
+- **Artigo 2**: priorizar os pares listados; pares adicionais dependem de aprovação explícita do
+  planejamento.
+- **Artigo 3**: incluir `I wonder...`, `I was wondering if...` e `I wonder whether...` para dúvida
+  e perguntas indiretas.
+- **Artigo 4**: não atribuir formalidade categórica a `someone/somebody` ou `anyone/anybody`;
+  explicar a intercambialidade geral e diferenças sutis de preferência e ritmo.
+- **Artigo 5**: selecionar aproximadamente 10 a 12 idioms da lista principal; itens opcionais só
+  entram se houver espaço e sem prejudicar relevância e concisão.
+- **Artigo 7**: usar explicações curtas e exemplos práticos; tópicos extensos podem ser reservados
+  para pauta futura, sem ampliar a série atual.
+- **Artigo 8**: distinguir escrita informal de redução fonética; não apresentar `gon'`, `-in'` ou
+  `'er` como grafias padronizadas e explicar a redução envolvendo `her` como fenômeno de pronúncia.
+- **Artigo 9**: manter dificuldades verificáveis para falantes de português brasileiro e excluir
+  `make × do` e `in × on × at`, já atribuídos aos Artigos 2 e 7.
+
 ## Artigo
 
-- Conteúdo em português brasileiro.
-- Exemplos em inglês americano.
-- 500–800 palavras como preferência.
-- Referência aos metadados aprovados.
-- Arquivo Markdown único.
+- **Conteúdo**: português brasileiro natural.
+- **Exemplos**: inglês americano.
+- **Extensão**: 500–800 palavras como preferência.
+- **Metadados aprovados**: referência ao conjunto definido no planejamento.
+- **Arquivo**: um único arquivo Markdown.
+- **Condição de criação**: o artigo só pode existir após aprovação do planejamento correspondente.
 
-**Regra:** artigo só pode existir após aprovação do planejamento correspondente.
+**Regra:** mudanças substanciais ao planejamento aprovado exigem nova aprovação antes da redação.
 
 ## Arquivo do artigo
 
@@ -64,9 +84,9 @@ prefixo numérico fixo do tema.
 - Descrição.
 - Posicionamento no texto.
 - Legenda.
-- Fonte/licença ou prompt completo.
+- Fonte/licença da imagem pesquisada ou prompt completo da imagem gerada.
 
-Para geração por IA, o prompt deve conter exatamente:
+**Prompt**: campo obrigatório quando a imagem for gerada por IA. Deve conter exatamente:
 `Adicione @EvandroAmparo no canto inferior direito`.
 
 ## Metadados SEO

@@ -9,6 +9,7 @@ O responsável editorial DEVE apresentar exatamente os campos abaixo antes da re
 | Público | Define o leitor dentro dos perfis da especificação |
 | Limites | Separar o que pertence e o que não pertence ao artigo |
 | Razão na série | Diferencia o artigo dos demais oito |
+| Seleção da pauta | Registra itens incluídos e omitidos; justifica omissões e respeita as restrições específicas do artigo em `spec.md` |
 | Título editorial | Natural e específico, não lista artificial de palavras-chave |
 | Título SEO | Claro para busca e diferente do título editorial quando necessário |
 | Slug | Legível, curto e separado do nome do arquivo |

@@ -111,62 +111,106 @@ decisão explícita de uso ou não uso de imagem.
 
 ### Artigo 1 — Palavras em inglês que parecem iguais, mas têm significados diferentes
 
+**Objetivo**: evitar confusões entre palavras parecidas, especialmente falsos cognatos e
+diferenças de significado.
+
 Priorizar: `actually × currently × nowadays`, `eventually × finally × possibly`,
-`realize × notice`, `assume × presume`, `attend × assist` e `advice × advise`.
+`realize × notice`, `assume × presume`, `attend × assist` e `advice × advise`. Os exemplos
+devem mostrar como essas diferenças aparecem em conversas e no trabalho.
 
 ### Artigo 2 — Qual palavra usar em inglês? Diferenças que fazem parte do dia a dia
 
+**Objetivo**: apresentar diferenças de vocabulário úteis em conversas cotidianas.
+
 Priorizar: `borrow × lend`, `remember × remind`, `miss × lose`, `job × work`, `fun × funny`,
-`challenge × problem`, `happy × glad × cheerful` e `make × do`.
+`challenge × problem`, `happy × glad × cheerful` e `make × do`. A seleção deve privilegiar
+esses pares; não incluir pares adicionais sem aprovação explícita do planejamento, pois a pauta
+já contém bastante conteúdo.
 
 ### Artigo 3 — Expressões em inglês para falar de forma mais natural no dia a dia e no trabalho
+
+**Objetivo**: apresentar expressões úteis em conversas e no ambiente profissional, distinguindo
+naturalidade de formalidade.
 
 Priorizar um conjunto representativo entre: `nothing against`, `feel free`,
 `cut someone some slack`, `great minds think alike`, `it's the thought that counts`,
 `I wish I could`, `my treat`, `get a lay of the land`, `keep an eye on × keep an eye out for`,
-`up to × down to`, `fresh out of the oven` e `wonder × wondering`.
+`up to × down to` e `fresh out of the oven`. Incluir também `I wonder...`, `I was wondering if...`
+e `I wonder whether...` para mostrar como expressar dúvida ou fazer perguntas indiretas.
+Os exemplos devem contextualizar os diferentes usos das expressões selecionadas.
 
 ### Artigo 4 — Como responder em inglês: expressões naturais para conversas do dia a dia
+
+**Objetivo**: mostrar maneiras naturais de responder em situações comuns.
 
 Priorizar: `you're welcome × no problem × happy to help × my pleasure × any time`,
 `fine × good × well`, `too bad × that's too bad × what a shame × what a pity`,
 `hey × hi × hello`, `someone × somebody × anyone × anybody × everyone × everybody` e
-`I'm home × I'm at home`.
+`I'm home × I'm at home`. Não caracterizar `someone` como necessariamente mais formal que
+`somebody`, nem `anyone` como mais formal que `anybody`; explicar que, em geral, são formas
+intercambiáveis, com pequenas diferenças de preferência e ritmo.
 
 ### Artigo 5 — Idioms em inglês: expressões idiomáticas que vale a pena conhecer
 
-Selecionar os idioms mais relevantes para manter leitura agradável e não utilizar todos
-obrigatoriamente. A pauta inclui `low-hanging fruit`, `call it a day`, `keep the ball rolling`,
+**Objetivo**: reunir expressões idiomáticas que aparecem em conversas, filmes, reuniões e
+situações cotidianas.
+
+A seleção principal é: `low-hanging fruit`, `call it a day`, `keep the ball rolling`,
 `out of the blue`, `in the first place`, `when push comes to shove`, `one of a kind`,
 `make up your mind`, `all along`, `big deal`, `piece of cake`, `take it easy`, `by heart`,
-`cup of tea`, `rule out`, `in your dreams`, `over my dead body`, `easy-peasy`, `super-duper`,
-`have an easy ride / give someone an easy ride` e `follow the money`.
+`cup of tea` e `rule out`. Selecionar aproximadamente 10 a 12 expressões para manter a leitura
+agradável; agrupar algumas por contexto ou significado quando isso ajudar a compreensão.
 
-### Artigo 6 — Diferenças entre palavras em inglês: como pequenas mudanças alteram o significado
+Se houver espaço, considerar também `in your dreams`, `over my dead body`, `easy-peasy`,
+`super-duper`, `have an easy ride / give someone an easy ride` e `follow the money`. A inclusão
+de itens dessa lista opcional não deve comprometer concisão nem relevância.
+
+### Artigo 6 — Pequenas palavras, grandes diferenças: como nuances em inglês mudam o sentido
+
+**Objetivo**: mostrar como pequenas palavras podem alterar o sentido de uma frase.
 
 Priorizar: `rather than × instead of`, `over time × overtime`, `since × as × because`,
 `due to × because of`, `further × more`, `quick × fast`, `what × which`, `if × whether`,
-`nor × neither` e `already × yet × still`.
+`nor × neither` e `already × yet × still`. Usar exemplos curtos que evidenciem diferenças reais,
+sem prolongar a explicação gramatical.
 
 ### Artigo 7 — Gramática inglesa na prática: estruturas que fazem diferença na comunicação
 
-Priorizar: `a × an`, `a × one`, `so × so that`, `this × that`, `in × on × at`,
-`take note × take notes × make a note of`, variações de `there is / there are`,
-`can × may × might`, `should × would` e `shall × will`.
+**Objetivo**: abordar estruturas gramaticais e auxiliares que ajudam a construir frases
+corretamente.
 
-### Artigo 8 — Inglês falado: reduções e expressões que você ouve, mas nem sempre reconhece
+Priorizar: `a × an`, `a × one`, `so × so that`, `this × that`, `in × on × at`,
+`take note × take notes × make a note of`, `there is / there are` e variações (`there was /
+there were`, `there will be`, `there seems to be`, `there isn't / there aren't`),
+`can × may × might`, `should × would` e `shall × will`. Apresentar cada assunto com explicação
+curta e exemplos práticos. Se algum tópico exigir explicação extensa, ele pode ser reservado
+para uma pauta futura independente, sem ampliar esta série de nove artigos.
+
+### Artigo 8 — O inglês que você ouve, mas nem sempre vê escrito
+
+**Objetivo**: explicar reduções e formas informais comuns na fala americana.
 
 Cobrir contrações como `don't`, `isn't`, `aren't` e `can't`; `gotta`; `going to × gonna`;
-`gon'`; redução de `-ing` para `-in'` na fala; reduções envolvendo `them ('em)` e reduções de
-pronúncia envolvendo `her`. A redação DEVE diferenciar escrita informal de reduções fonéticas e
-NÃO DEVE apresentar grafias fonéticas como regras ortográficas padronizadas.
+`gon'`; redução de `-ing` para `-in'` na fala; reduções envolvendo `them` (representadas
+informalmente como `'em`) e reduções de pronúncia envolvendo `her`, como em `tell her`.
+Diferenciar formas informais que aparecem na escrita de reduções que ocorrem principalmente
+na pronúncia. Explicar que `gonna` é comum na escrita informal e que representar `-ing` como
+`-in'` é uma escolha estilística, não uma regra ortográfica. Não apresentar `'er` como
+contração escrita padronizada de `her`; explicar o fenômeno fonético sem sugerir que essa
+grafia seja uma convenção geral.
 
 ### Artigo 9 — Erros comuns de brasileiros ao falar inglês — e como evitá-los
 
-Cobrir fonemas ausentes ou diferentes em português, palavras semelhantes na grafia mas
-diferentes na pronúncia, palavras de origem latina que causam confusão, `expire × expiration`,
-`bother × hinder × get in the way × be in the way` e outros erros relevantes encontrados durante
-a pesquisa editorial.
+**Objetivo**: tratar de dificuldades recorrentes de brasileiros relacionadas à pronúncia,
+escrita e escolha de palavras.
+
+Cobrir fonemas que não existem em português ou que funcionam de maneira diferente, palavras
+com grafia semelhante mas pronúncia diferente, palavras de origem latina que parecem familiares
+mas podem causar confusão, `expire × expiration` e
+`bother × hinder × get in the way × be in the way`. Outros erros só podem ser incluídos quando
+a pesquisa editorial confirmar sua relevância específica para falantes de português brasileiro.
+Não incluir `make × do` nem `in × on × at`, já atribuídos aos Artigos 2 e 7; manter a identidade
+do artigo nas dificuldades particularmente comuns para brasileiros.
 
 ### Edge Cases
 
@@ -181,9 +225,14 @@ a pesquisa editorial.
 - Um item da pauta pode estar relacionado a outro artigo: o planejamento deve declarar
   explicitamente o limite do assunto e selecionar exemplos que não repitam o conteúdo da série.
 - No Artigo 5, o editor pode omitir itens da pauta: a omissão é válida quando melhora a leitura
-  e todos os exemplos selecionados cumprem o tema central de idioms.
-- No Artigo 8, uma forma fonética pode ser usada apenas como exemplo de fala: ela não pode ser
-  apresentada como grafia formal ou como substituição automática da escrita padrão.
+  e os idioms selecionados cumprem o tema central.
+- No Artigo 7, um tópico que exija explicação extensa pode ser reservado para uma pauta futura,
+  sem alterar o escopo fixo desta série.
+- No Artigo 8, uma forma fonética pode ser usada apenas para explicar a fala: ela não pode ser
+  apresentada como grafia formal ou como substituição automática da escrita padrão; em particular,
+  `'er` não deve ser apresentada como contração escrita padronizada de `her`.
+- No Artigo 9, erros adicionais só podem ser incluídos quando forem relevantes e verificáveis
+  para falantes de português brasileiro, sem reintroduzir assuntos atribuídos aos Artigos 2 e 7.
 - Uma imagem livre não apresenta licença suficientemente clara: ela deve ser substituída por
   outra opção ou por geração controlada.
 - O usuário aprova o planejamento, mas depois solicita mudanças substanciais: a redação deve
@@ -271,6 +320,28 @@ a pesquisa editorial.
   09 para o Artigo 9.
 - **FR-036**: Cada mudança de título editorial DEVE preservar o prefixo numérico fixo do artigo
   correspondente e atualizar apenas a parte derivada do título.
+- **FR-037**: O planejamento do Artigo 2 DEVE priorizar os pares definidos na pauta e NÃO DEVE
+  incluir pares adicionais sem aprovação explícita do planejamento, pois o conjunto prioritário
+  já oferece cobertura ampla.
+- **FR-038**: O planejamento do Artigo 3 DEVE incluir usos de `I wonder...`,
+  `I was wondering if...` e `I wonder whether...` para expressar dúvida ou formular perguntas
+  indiretas, com exemplos contextualizados.
+- **FR-039**: O planejamento do Artigo 4 NÃO DEVE classificar `someone` como necessariamente mais
+  formal que `somebody`, nem `anyone` como necessariamente mais formal que `anybody`; DEVE
+  apresentar essas formas como geralmente intercambiáveis, com diferenças sutis de preferência
+  e ritmo.
+- **FR-040**: O planejamento do Artigo 5 DEVE selecionar aproximadamente 10 a 12 idioms da lista
+  principal da pauta e pode incluir itens da lista opcional somente quando houver espaço e sem
+  prejudicar a concisão ou a relevância.
+- **FR-041**: O planejamento do Artigo 7 DEVE apresentar explicações curtas e exemplos práticos
+  para os tópicos prioritários; tópicos que exijam explicação extensa podem ser reservados para
+  uma pauta futura independente, sem ampliar esta série.
+- **FR-042**: O planejamento do Artigo 8 DEVE distinguir formas informais escritas de reduções
+  principalmente fonéticas e NÃO DEVE apresentar `gon'`, `-in'` ou `'er` como grafias
+  padronizadas; a redução envolvendo `her` deve ser explicada como fenômeno de pronúncia.
+- **FR-043**: O planejamento do Artigo 9 DEVE manter foco em dificuldades relevantes e verificáveis
+  para falantes de português brasileiro, incluindo os tópicos prioritários da pauta, e DEVE
+  excluir `make × do` e `in × on × at`, que pertencem aos Artigos 2 e 7.
 
 ### Key Entities
 
@@ -323,13 +394,13 @@ a pesquisa editorial.
   caracteres especiais ou nomes duplicados.
 - **SC-013**: Todos os nove planejamentos correspondem à pauta detalhada do artigo
   correspondente e registram seleção ou omissão justificável dos itens fornecidos.
-- **SC-014**: No Artigo 5, pelo menos 50% dos exemplos selecionados são suficientemente
-  relevantes para conversa cotidiana ou ambiente profissional e os demais podem ser omitidos
-  sem comprometer o tema.
-- **SC-015**: Na revisão dos Artigos 8 e 9, zero exemplos apresentam uma redução fonética como
-  grafia formal ou regra ortográfica padronizada.
-- **SC-016**: Em uma revisão cruzada dos Artigos 1, 2, 6 e 7, não existem explicações essenciais
-  ou exemplos centrais repetidos sem justificativa editorial registrada.
+- **SC-014**: O planejamento do Artigo 5 seleciona aproximadamente 10 a 12 idioms da lista
+  principal e justifica omissões ou inclusões opcionais sem comprometer relevância e concisão.
+- **SC-015**: Na revisão do Artigo 8, zero exemplos apresentam reduções fonéticas como grafia
+  formal ou padronizada, incluindo a apresentação de `'er` como contração escrita de `her`.
+- **SC-016**: Em uma revisão cruzada dos Artigos 1, 2, 3, 4, 6, 7 e 9, não existem explicações
+  essenciais ou exemplos centrais repetidos sem justificativa editorial registrada, e os limites
+  específicos definidos para os Artigos 4 e 9 são respeitados.
 - **SC-017**: 100% dos nomes dos nove arquivos começam pelo prefixo correto de 01 a 09,
   correspondente à posição fixada na pauta.
 

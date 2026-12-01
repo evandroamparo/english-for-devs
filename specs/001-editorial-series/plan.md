@@ -8,8 +8,9 @@
 
 Entregar nove artigos editoriais curtos para desenvolvedores brasileiros por meio de um fluxo
 manual, sequencial e aprovado pelo usuário. A execução será documental: cada solicitação gera
-primeiro um planejamento completo, aguarda aprovação e só então cria exatamente um arquivo
-Markdown aprovado em `articles/`.
+primeiro um planejamento completo alinhado à pauta revisada, registrando itens incluídos,
+omitidos e limites específicos do artigo. Após aprovação e autorização de redação, cria
+exatamente um arquivo Markdown aprovado em `articles/`.
 
 ## Technical Context
 
@@ -19,8 +20,8 @@ Markdown aprovado em `articles/`.
 
 **Storage**: Arquivos Markdown locais em `articles/`
 
-**Testing**: Checklist editorial, revisão de nome de arquivo, contagem de palavras e revisão de
-coerência da série
+**Testing**: Revisão editorial do planejamento e artigo contra a pauta revisada, limites entre
+artigos, nomes de arquivo, contagem de palavras, SEO e consistência da série
 
 **Target Platform**: Repositório de conteúdo; publicação em plataforma posterior fora do escopo
 
@@ -29,7 +30,8 @@ coerência da série
 **Performance Goals**: Um planejamento aprovado por artigo; um artigo final produzido por vez
 
 **Constraints**: Aprovação obrigatória antes da redação; inglês americano; preferência de 500 a
-800 palavras; nenhuma execução automática entre artigos
+800 palavras; limites e regras específicas por artigo conforme `spec.md`; nenhuma execução
+automática entre artigos
 
 **Scale/Scope**: Exatamente nove artigos independentes, com sequência editorial controlada
 
@@ -47,6 +49,8 @@ coerência da série
 8. **Produção sequencial**: PASSAR — apenas um planejamento por comando e redação após aprovação.
 9. **Arquivo Markdown**: PASSAR — um arquivo por artigo com prefixo fixo de dois dígitos
    derivado da ordem da pauta e restante derivado do título aprovado.
+10. **Pauta revisada**: PASSAR — seleção, omissões e restrições específicas por artigo são
+    verificadas sem ampliar a série além dos nove temas.
 
 ## Project Structure
 
@@ -58,10 +62,12 @@ specs/001-editorial-series/
 ├── research.md
 ├── data-model.md
 ├── quickstart.md
+├── pauta-revisada.md
 ├── contracts/
 │   ├── editorial-plan.md
 │   └── article-frontmatter.md
 └── checklists/
+    ├── editorial-series.md
     └── requirements.md
 ```
 
@@ -76,7 +82,8 @@ articles/
 ```
 
 **Structure Decision**: Usar `articles/` na raiz do repositório para os nove arquivos finais.
-Os artefatos operacionais permanecem em `specs/001-editorial-series/`.
+Os artefatos operacionais permanecem em `specs/001-editorial-series/`; `pauta-revisada.md`
+registra a fonte editorial fornecida e `spec.md` é a referência normativa consolidada.
 
 ## Complexity Tracking
 

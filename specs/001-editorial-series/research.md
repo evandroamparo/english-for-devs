@@ -28,18 +28,32 @@
 | 03 | Expressões em inglês para falar de forma mais natural no dia a dia e no trabalho |
 | 04 | Como responder em inglês: expressões naturais para conversas do dia a dia |
 | 05 | Idioms em inglês: expressões idiomáticas que vale a pena conhecer |
-| 06 | Diferenças entre palavras em inglês: como pequenas mudanças alteram o significado |
+| 06 | Pequenas palavras, grandes diferenças: como nuances em inglês mudam o sentido |
 | 07 | Gramática inglesa na prática: estruturas que fazem diferença na comunicação |
-| 08 | Inglês falado: reduções e expressões que você ouve, mas nem sempre reconhece |
+| 08 | O inglês que você ouve, mas nem sempre vê escrito |
 | 09 | Erros comuns de brasileiros ao falar inglês — e como evitá-los |
 
 ## Decisão: Limites de cada tema
 
 - **Decision**: planejar os nove temas em sequência, documentando o que pertence e não pertence a
-  cada artigo.
-- **Rationale**: reduz sobreposição e permite criar a série com exemplos distintos.
-- **Alternatives considered**: definir apenas uma lista de tópicos seria insuficiente para resolver
-  coincidências entre falsos cognatos, diferenças de palavras e erros comuns.
+  cada artigo, usando a pauta revisada como fonte e `spec.md` como referência normativa consolidada.
+- **Rationale**: reduz sobreposição e permite criar a série com exemplos distintos, preservando as
+  seleções e ressalvas editoriais da revisão mais recente.
+- **Alternatives considered**: manter a pauta anterior sem as novas ressalvas ou definir apenas uma
+  lista de tópicos seria insuficiente para resolver coincidências entre falsos cognatos, diferenças
+  de palavras e erros comuns.
+
+## Decisão: Seleção e restrições específicas por artigo
+
+- **Decision**: respeitar os limites e instruções específicos registrados para cada artigo em
+  `spec.md`; registrar no planejamento o que foi incluído ou omitido e a justificativa de cada
+  omissão.
+- **Rationale**: a lista da pauta não tem o mesmo papel em todos os artigos: o Artigo 5 admite
+  seleção de aproximadamente 10 a 12 idioms principais; o Artigo 7 deve manter explicações curtas;
+  os Artigos 8 e 9 exigem distinções de escrita/fonética e de público linguístico; e os Artigos 2,
+  3 e 4 têm ressalvas próprias de escopo e uso.
+- **Alternatives considered**: tratar todas as listas como cobertura obrigatória ou deixar as
+  ressalvas apenas implícitas foi descartado por aumentar extensão, ambiguidade e sobreposição.
 
 ## Decisão: Ordem editorial recomendada
 
@@ -48,9 +62,9 @@
 3. Expressões naturais para o dia a dia e o trabalho.
 4. Como responder em inglês naturalmente.
 5. Idioms úteis em contextos reais.
-6. Pequenas diferenças entre palavras.
+6. Pequenas palavras e nuances que alteram o sentido.
 7. Gramática inglesa aplicada à comunicação.
-8. Inglês falado: reduções e expressões reconhecíveis.
+8. O inglês falado e as formas que nem sempre aparecem na escrita.
 9. Erros comuns de brasileiros e formas naturais de evitá-los.
 
 Essa ordem começa por ambiguidades comuns de vocabulário, avança para uso conversacional e

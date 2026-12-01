@@ -57,3 +57,4 @@ Antes da entrega, o responsável DEVE verificar:
 - Decisão de imagem representada ou omitida conforme o plano.
 - Precisão linguística e naturalidade.
 - Limites do tema respeitados.
+- Restrições específicas do artigo conforme `spec.md` respeitadas.

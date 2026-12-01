@@ -40,6 +40,22 @@ derivado do título editorial aprovado e contém o artigo completo.
 
 **Resultado esperado:** nenhuma segunda redação começa automaticamente.
 
+## Cenário 5: Validar os recortes da pauta revisada
+
+1. Para cada planejamento, comparar os itens selecionados e omitidos com a pauta correspondente
+   em `specs/001-editorial-series/spec.md`.
+2. No Artigo 5, confirmar a seleção aproximada de 10 a 12 idioms principais e a justificativa
+   para omissões ou inclusões da lista opcional.
+3. Nos Artigos 2, 3 e 4, confirmar respectivamente o limite de pares adicionais, a inclusão dos
+   usos `I wonder...` / `I was wondering if...` / `I wonder whether...` e a ausência de uma
+   hierarquia categórica de formalidade para `someone/somebody` e `anyone/anybody`.
+4. Nos Artigos 7, 8 e 9, confirmar respectivamente explicações curtas com exemplos práticos,
+   distinção entre escrita informal e redução fonética, e foco em dificuldades verificáveis para
+   falantes de português brasileiro sem `make × do` ou `in × on × at`.
+
+**Resultado esperado:** cada plano reflete a pauta revisada, explicita as omissões e respeita as
+restrições específicas sem ampliar os nove temas.
+
 ## Validações rápidas
 
 ```bash
