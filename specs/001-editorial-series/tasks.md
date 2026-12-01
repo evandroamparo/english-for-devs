@@ -48,7 +48,7 @@
 **Independent Test**: Solicitar o planejamento de qualquer artigo e confirmar que nenhum texto final ou arquivo em `articles/` é produzido antes da aprovação.
 
 - [X] T010 [US1] Present a complete planning package for Artigo 1 using `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T011 [US1] Present a complete planning package for Artigo 2 using `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T011 [US1] Present a complete planning package for Artigo 2 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [ ] T012 [US1] Present a complete planning package for Artigo 3 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [ ] T013 [US1] Present a complete planning package for Artigo 4 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [ ] T014 [US1] Present a complete planning package for Artigo 5 using `specs/001-editorial-series/contracts/editorial-plan.md`
@@ -74,7 +74,7 @@
 **Independent Test**: Concluir um artigo aprovado e confirmar que nenhum dos outros oito artigos é iniciado sem novo comando explícito.
 
 - [X] T025 [US2] After separate explicit writing authorization and approval, write Article 1 to `articles/01-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
-- [ ] T026 [US2] After separate explicit writing authorization and approval, write Article 2 to `articles/02-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
+- [X] T026 [US2] After separate explicit writing authorization and approval, write Article 2 to `articles/02-qual-palavra-usar-em-ingles-no-dia-a-dia.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [ ] T027 [US2] After separate explicit writing authorization and approval, write Article 3 to `articles/03-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [ ] T028 [US2] After separate explicit writing authorization and approval, write Article 4 to `articles/04-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [ ] T029 [US2] After separate explicit writing authorization and approval, write Article 5 to `articles/05-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
@@ -125,9 +125,9 @@
 **Purpose**: Validar consistência da série e fechar o fluxo sem iniciar artigos não autorizados.
 
 - [ ] T045 [P] Validate `Arquivo do artigo.número`, `Arquivo do artigo.nome` and `Arquivo do artigo.normalização` produce unique Markdown names with fixed prefixes 01–09 in `articles/` per `specs/001-editorial-series/data-model.md`
-- [ ] T046 [P] Validate `Tema da série.Limites` prevent unnecessary repeated explanations or essential examples across completed articles in `articles/` per `specs/001-editorial-series/data-model.md`
+- [X] T046 [P] Validate `Tema da série.Limites` prevent unnecessary repeated explanations or essential examples across completed articles in `articles/` per `specs/001-editorial-series/data-model.md`
 - [X] T047 [P] Validate `Artigo.conteúdo` remains natural in Brazilian Portuguese and `Artigo.exemplos` use American English in each approved article under `articles/` per `specs/001-editorial-series/data-model.md`
-- [ ] T048 Run the scenarios in `specs/001-editorial-series/quickstart.md` after at least one planning and approval cycle, then count every completed article and document any exception to `Artigo.extensão` in `specs/001-editorial-series/data-model.md`
+- [X] T048 Run the scenarios in `specs/001-editorial-series/quickstart.md` after at least one planning and approval cycle, then count every completed article and document any exception to `Artigo.extensão` in `specs/001-editorial-series/data-model.md`
 - [X] T049 Review `specs/001-editorial-series/checklists/editorial-series.md` and preserve unchecked reviewer-owned items
 - [X] T050 Confirm the workflow stops after every article unless the user gives a new explicit article command, as required by `specs/001-editorial-series/spec.md`
 
