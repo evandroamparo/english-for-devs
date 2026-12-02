@@ -190,14 +190,15 @@ para uma pauta futura independente, sem ampliar esta série de nove artigos.
 
 **Objetivo**: explicar reduções e formas informais comuns na fala americana.
 
-Cobrir contrações como `don't`, `isn't`, `aren't` e `can't`; `gotta`; `going to × gonna`;
-`gon'`; redução de `-ing` para `-in'` na fala; reduções envolvendo `them` (representadas
-informalmente como `'em`) e reduções de pronúncia envolvendo `her`, como em `tell her`.
-Diferenciar formas informais que aparecem na escrita de reduções que ocorrem principalmente
-na pronúncia. Explicar que `gonna` é comum na escrita informal e que representar `-ing` como
-`-in'` é uma escolha estilística, não uma regra ortográfica. Não apresentar `'er` como
-contração escrita padronizada de `her`; explicar o fenômeno fonético sem sugerir que essa
-grafia seja uma convenção geral.
+Cobrir contrações como `don't`, `isn't`, `aren't` e `can't`; a diferença entre `I have to`,
+`I've got to` e `I gotta`; `going to × gonna`; redução de `-ing` para `-in'` na fala; reduções
+envolvendo `them` (representadas informalmente como `'em`) e reduções de pronúncia envolvendo
+`her`, como em `tell her`. Omitir `gon'`, por ser pouco usado na prática. Diferenciar formas
+informais que aparecem na escrita de reduções que ocorrem principalmente na pronúncia. Explicar
+que `gonna` é comum na escrita informal e que representar `-ing` como `-in'` é uma escolha
+estilística, não uma regra ortográfica. `tell her` é a grafia padrão; `tell'er` pode ser mostrada somente como representação estilizada
+e deliberada em diálogo muito informal ou para reproduzir uma voz em ficção/letras, nunca como
+ortografia padronizada ou convenção geral.
 
 ### Artigo 9 — Erros comuns de brasileiros ao falar inglês — e como evitá-los
 
@@ -230,7 +231,8 @@ do artigo nas dificuldades particularmente comuns para brasileiros.
   sem alterar o escopo fixo desta série.
 - No Artigo 8, uma forma fonética pode ser usada apenas para explicar a fala: ela não pode ser
   apresentada como grafia formal ou como substituição automática da escrita padrão; em particular,
-  `'er` não deve ser apresentada como contração escrita padronizada de `her`.
+  `tell'er` só pode aparecer como representação estilizada não padronizada, enquanto `tell her`
+  permanece a grafia normal.
 - No Artigo 9, erros adicionais só podem ser incluídos quando forem relevantes e verificáveis
   para falantes de português brasileiro, sem reintroduzir assuntos atribuídos aos Artigos 2 e 7.
 - Uma imagem livre não apresenta licença suficientemente clara: ela deve ser substituída por
@@ -308,8 +310,9 @@ do artigo nas dificuldades particularmente comuns para brasileiros.
   sintática.
 - **FR-031**: O planejamento do Artigo 8 DEVE separar escrita padrão, escrita informal percebida em
   diálogo e reduções fonéticas realmente pronunciadas.
-- **FR-032**: O planejamento do Artigo 8 NÃO DEVE apresentar `gon'`, `gonna`, `-in'` ou outras
-  formas fonéticas como ortografia formal recomendada.
+- **FR-032**: O planejamento do Artigo 8 NÃO DEVE apresentar `gonna`, `-in'` ou outras formas
+  fonéticas como ortografia formal recomendada; `tell'er` só pode ser mostrada como representação
+  estilizada deliberada, com a forma padrão `tell her` claramente identificada.
 - **FR-033**: O planejamento do Artigo 9 DEVE basear pronúncia e erros em contrastes verificáveis
   entre inglês e português brasileiro, sem generalizações sobre todos os falantes.
 - **FR-034**: Antes da aprovação de cada planejamento, o responsável DEVE declarar os limites do
@@ -337,8 +340,9 @@ do artigo nas dificuldades particularmente comuns para brasileiros.
   para os tópicos prioritários; tópicos que exijam explicação extensa podem ser reservados para
   uma pauta futura independente, sem ampliar esta série.
 - **FR-042**: O planejamento do Artigo 8 DEVE distinguir formas informais escritas de reduções
-  principalmente fonéticas e NÃO DEVE apresentar `gon'`, `-in'` ou `'er` como grafias
-  padronizadas; a redução envolvendo `her` deve ser explicada como fenômeno de pronúncia.
+  principalmente fonéticas e NÃO DEVE apresentar `-in'` ou `tell'er` como grafias padronizadas;
+  a redução envolvendo `her` deve ser explicada como fenômeno de pronúncia, com `tell her`
+  identificada como forma escrita padrão.
 - **FR-043**: O planejamento do Artigo 9 DEVE manter foco em dificuldades relevantes e verificáveis
   para falantes de português brasileiro, incluindo os tópicos prioritários da pauta, e DEVE
   excluir `make × do` e `in × on × at`, que pertencem aos Artigos 2 e 7.
@@ -397,7 +401,8 @@ do artigo nas dificuldades particularmente comuns para brasileiros.
 - **SC-014**: O planejamento do Artigo 5 seleciona aproximadamente 10 a 12 idioms da lista
   principal e justifica omissões ou inclusões opcionais sem comprometer relevância e concisão.
 - **SC-015**: Na revisão do Artigo 8, zero exemplos apresentam reduções fonéticas como grafia
-  formal ou padronizada, incluindo a apresentação de `'er` como contração escrita de `her`.
+  formal ou padronizada, incluindo a apresentação de `tell'er` como contração escrita padrão de
+  `tell her`.
 - **SC-016**: Em uma revisão cruzada dos Artigos 1, 2, 3, 4, 6, 7 e 9, não existem explicações
   essenciais ou exemplos centrais repetidos sem justificativa editorial registrada, e os limites
   específicos definidos para os Artigos 4 e 9 são respeitados.

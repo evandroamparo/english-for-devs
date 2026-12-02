@@ -46,8 +46,11 @@ Mudanças substanciais retornam o planejamento a `rascunho` e exigem nova aprova
   entram se houver espaço e sem prejudicar relevância e concisão.
 - **Artigo 7**: usar explicações curtas e exemplos práticos; tópicos extensos podem ser reservados
   para pauta futura, sem ampliar a série atual.
-- **Artigo 8**: distinguir escrita informal de redução fonética; não apresentar `gon'`, `-in'` ou
-  `'er` como grafias padronizadas e explicar a redução envolvendo `her` como fenômeno de pronúncia.
+- **Artigo 8**: comparar `I have to`, `I've got to` e `I gotta`; distinguir escrita informal de
+  redução fonética; omitir `gon'` por sua baixa frequência prática. Manter `tell her` como grafia
+  padrão e permitir `tell'er` apenas como representação estilizada e não padronizada em diálogo
+  muito informal ou para reproduzir uma voz em ficção/letras; explicar a redução envolvendo `her`
+  como fenômeno de pronúncia.
 - **Artigo 9**: manter dificuldades verificáveis para falantes de português brasileiro e excluir
   `make × do` e `in × on × at`, já atribuídos aos Artigos 2 e 7.
 

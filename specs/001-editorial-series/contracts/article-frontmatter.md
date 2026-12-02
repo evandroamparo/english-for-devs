@@ -10,6 +10,8 @@ Cada artigo aprovado DEVE existir em um único arquivo Markdown localizado em `a
 - Preferência de 500–800 palavras.
 - Metadados coerentes com o planejamento aprovado.
 - Nenhuma explicação ou exemplo duplicado desnecessariamente dentro da série.
+- Exemplos claros, contextualizados e em blocos destacados separados; incluir tradução ou paráfrase natural em português sempre que isso ajudar a compreensão.
+- Idioms devem vir acompanhados de significado explicado em português; incluir links para artigos relacionados quando forem relevantes.
 
 ## Convenção de nome
 
@@ -56,5 +58,8 @@ Antes da entrega, o responsável DEVE verificar:
 - Estrutura H2 aprovada.
 - Decisão de imagem representada ou omitida conforme o plano.
 - Precisão linguística e naturalidade.
+- Cada exemplo deixa claro o contexto e o uso correto da expressão ou estrutura.
+- Traduções e paráfrases comunicam o sentido pretendido sem depender de equivalências literais.
+- Links para artigos relacionados, quando disponíveis e pertinentes.
 - Limites do tema respeitados.
 - Restrições específicas do artigo conforme `spec.md` respeitadas.
