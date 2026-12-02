@@ -2,5 +2,7 @@
 Thumbs.db
 *.tmp
 *.swp
+*.log
+.env*
 .vscode/
 .idea/
