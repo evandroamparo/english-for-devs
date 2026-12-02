@@ -53,7 +53,19 @@ Observe que a expressão não significa apenas “eu gostaria”. Ela transmite 
 
 Ao chegar em um projeto desconhecido, `get a lay of the land` significa entender o panorama antes de decidir: `Before I change the architecture, I want to get a lay of the land.` (Antes de mudar a arquitetura, quero entender melhor a situação.)
 
-As expressões `up to` e `down to` aparecem em contextos diferentes. `It's up to you` indica que a decisão pertence a outra pessoa: `It's up to you to choose the final format.` Já `It's down to the team` destaca a responsabilidade ou condição final: `The launch is down to the team finishing the tests.` Os sentidos variam, por isso o contexto é essencial.
+As expressões `up to` e `down to` aparecem em contextos diferentes. `It's up to you` indica que a decisão pertence a outra pessoa:
+
+> `It's up to you to choose the final format.`
+> /ˈɪts ʌp tə ju tə tʃuːz ðə ˈfaɪnəl ˈfɔːrmæt/
+> (A decisão de escolher o formato final é sua.)
+
+Já `It's down to the team` destaca a responsabilidade ou condição final:
+
+> `The launch is down to the team finishing the tests.`
+> /ðə lɔːntʃ ɪz daʊn tə ðə tiːm ˈfɪnɪʃɪŋ ðə tɛsts/
+> (O lançamento depende de a equipe terminar os testes.)
+
+Os sentidos variam, por isso o contexto é essencial.
 
 ## Saber o que está acontecendo perto de você
 
@@ -88,3 +100,5 @@ Antes de usar uma expressão, pergunte:
 - Estou usando `I wonder`, `I was wondering if` ou `I wonder whether` para expressar dúvida ou pedir algo de forma indireta?
 
 Expressões naturais não tornam qualquer mensagem correta automaticamente. Elas ganham precisão quando combinam com a situação, o vínculo entre pessoas e a intenção. Com prática, você começa a escolher não apenas palavras reconhecíveis, mas frases que realmente constroem a conversa.
+
+Para aprofundar limites semelhantes, veja [Pequenas palavras e nuances em inglês](./06-pequenas-palavras-como-nuances-em-ingles-mudam-o-sentido.md) e [Idioms em inglês no trabalho](./05-idioms-em-ingles-expressoes-uteis-no-trabalho-e-no-dia-a-dia.md).

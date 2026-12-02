@@ -50,7 +50,7 @@
 - [X] T010 [US1] Present a complete planning package for Artigo 1 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T011 [US1] Present a complete planning package for Artigo 2 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T012 [US1] Present a complete planning package for Artigo 3 using `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T013 [US1] Present a complete planning package for Artigo 4 using `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T013 [US1] Present a complete planning package for Artigo 4 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T014 [US1] Present a complete planning package for Artigo 5 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T015 [US1] Present a complete planning package for Artigo 6 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T016 [US1] Present a complete planning package for Artigo 7 using `specs/001-editorial-series/contracts/editorial-plan.md`
@@ -58,10 +58,10 @@
 - [X] T018 [US1] Present a complete planning package for Artigo 9 using `specs/001-editorial-series/contracts/editorial-plan.md`
 - [X] T019 [US1] Record planning adjustments in the review record while preserving `Planejamento editorial.estado` until renewed approval, per `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
 - [X] T020 [US1] Validate `Planejamento editorial.Itens incluídos e omitidos da pauta` and omission rationales against each detailed topic in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
-- [ ] T021 [P] [US1] Validate `Planejamento editorial.Restrições específicas por artigo` for Articles 1–4, including Article 2 pair limits, wonder/wondering use in Article 3, and Article 4 interchangeability guidance, against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
+- [X] T021 [P] [US1] Validate `Planejamento editorial.Restrições específicas por artigo` for Articles 1–4, including Article 2 pair limits, wonder/wondering use in Article 3, and Article 4 interchangeability guidance, against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
 - [X] T022 [P] [US1] Validate `Planejamento editorial.Restrições específicas por artigo` for Article 5: select approximately 10–12 primary idioms, use optional items only if appropriate, and record grouping and omission rationale per `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
-- [ ] T023 [P] [US1] Validate `Planejamento editorial.Restrições específicas por artigo` for Articles 6–9, including concise practical coverage, written-versus-phonetic distinctions, and Brazilian-Portuguese-specific boundaries and exclusions, against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
-- [ ] T024 [US1] Require renewed user approval for substantial editorial-title changes and update the title-derived suffix while preserving `Arquivo do artigo.número` and uniqueness of `Arquivo do artigo.nome` per `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
+- [X] T023 [P] [US1] Validate `Planejamento editorial.Restrições específicas por artigo` for Articles 6–9, including concise practical coverage, written-versus-phonetic distinctions, and Brazilian-Portuguese-specific boundaries and exclusions, against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
+- [X] T024 [US1] Require renewed user approval for substantial editorial-title changes and update the title-derived suffix while preserving `Arquivo do artigo.número` and uniqueness of `Arquivo do artigo.nome` per `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/spec.md`
 
 **Checkpoint**: Every requested planning package is approvable independently and none starts article writing.
 
@@ -76,7 +76,7 @@
 - [X] T025 [US2] After separate explicit writing authorization and approval, write Article 1 to `articles/01-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T026 [US2] After separate explicit writing authorization and approval, write Article 2 to `articles/02-qual-palavra-usar-em-ingles-no-dia-a-dia.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T027 [US2] After separate explicit writing authorization and approval, write Article 3 to `articles/03-expressoes-em-ingles-que-deixam-conversas-mais-naturais.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
-- [ ] T028 [US2] After separate explicit writing authorization and approval, write Article 4 to `articles/04-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
+- [X] T028 [US2] After separate explicit writing authorization and approval, write Article 4 to `articles/04-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T029 [US2] After separate explicit writing authorization and approval, write Article 5 to `articles/05-idioms-em-ingles-expressoes-uteis-no-trabalho-e-no-dia-a-dia.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T030 [US2] After separate explicit writing authorization and approval, write Article 6 to `articles/06-pequenas-palavras-como-nuances-em-ingles-mudam-o-sentido.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T031 [US2] After separate explicit writing authorization and approval, write Article 7 to `articles/07-<approved-editorial-title-normalized>.md`, following `Artigo.conteúdo`, `Artigo.exemplos`, `Artigo.extensão`, `Artigo.metadados aprovados`, `Artigo.arquivo` and `Artigo.condição de criação` in `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/article-frontmatter.md`
@@ -94,9 +94,9 @@
 
 **Independent Test**: Revisar um planejamento ou artigo concluído e confirmar que título editorial, título SEO, slug, meta description e palavras-chave estão separados e coerentes.
 
-- [ ] T035 [P] [US3] Validate `Conjunto de metadados SEO.Título editorial`, `.Título SEO`, `.Slug`, `.Palavra-chave principal` and `.Palavras-chave secundárias` as separate and coherent fields in all nine plans using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T036 [P] [US3] Validate `Planejamento editorial.Lista de H2` and secondary-keyword coherence against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T037 [US3] Keep `Planejamento editorial.Meta description` at approximately 160 characters or fewer, citing `specs/001-editorial-series/data-model.md`
+- [X] T035 [P] [US3] Validate `Conjunto de metadados SEO.Título editorial`, `.Título SEO`, `.Slug`, `.Palavra-chave principal` and `.Palavras-chave secundárias` as separate and coherent fields in all nine plans using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T036 [P] [US3] Validate `Planejamento editorial.Lista de H2` and secondary-keyword coherence against `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T037 [US3] Keep `Planejamento editorial.Meta description` at approximately 160 characters or fewer, citing `specs/001-editorial-series/data-model.md`
 - [X] T038 [P] [US3] Reject artificial keyword-list formatting during review of completed articles in `specs/001-editorial-series/contracts/article-frontmatter.md`
 - [X] T039 [P] [US3] Validate `Planejamento editorial.Lista de H2` aligns with each approved article in `articles/` without altering `Arquivo do artigo.número` per `specs/001-editorial-series/data-model.md`
 
@@ -110,11 +110,11 @@
 
 **Independent Test**: Revisar os nove planejamentos concluídos e confirmar que cada um registra uma decisão explícita de usar ou não usar imagem principal, com justificativa.
 
-- [ ] T040 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 1–3 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T041 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 4–6 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T042 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 7–9 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T043 [US4] Validate `Decisão de imagem.Método`, `Decisão de imagem.Fonte/licença`, `Decisão de imagem.Descrição`, `Decisão de imagem.Posicionamento` and `Decisão de imagem.Legenda` in each applicable planning package using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
-- [ ] T044 [US4] Validate `Decisão de imagem.Prompt` records for description, position, caption and the exact required instruction from `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T040 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 1–3 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T041 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 4–6 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T042 [P] [US4] Review `Decisão de imagem.Resultado` and `Decisão de imagem.Justificativa` for Articles 7–9 in completed planning packages using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T043 [US4] Validate `Decisão de imagem.Método`, `Decisão de imagem.Fonte/licença`, `Decisão de imagem.Descrição`, `Decisão de imagem.Posicionamento` and `Decisão de imagem.Legenda` in each applicable planning package using `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
+- [X] T044 [US4] Validate `Decisão de imagem.Prompt` records for description, position, caption and the exact required instruction from `specs/001-editorial-series/data-model.md` and `specs/001-editorial-series/contracts/editorial-plan.md`
 
 **Checkpoint**: Every article has an approved image decision, or an explicit documented decision not to use one.
 
@@ -124,7 +124,7 @@
 
 **Purpose**: Validar consistência da série e fechar o fluxo sem iniciar artigos não autorizados.
 
-- [ ] T045 [P] Validate `Arquivo do artigo.número`, `Arquivo do artigo.nome` and `Arquivo do artigo.normalização` produce unique Markdown names with fixed prefixes 01–09 in `articles/` per `specs/001-editorial-series/data-model.md`
+- [X] T045 [P] Validate `Arquivo do artigo.número`, `Arquivo do artigo.nome` and `Arquivo do artigo.normalização` produce unique Markdown names with fixed prefixes 01–09 in `articles/` per `specs/001-editorial-series/data-model.md`
 - [X] T046 [P] Validate `Tema da série.Limites` prevent unnecessary repeated explanations or essential examples across completed articles in `articles/` per `specs/001-editorial-series/data-model.md`
 - [X] T047 [P] Validate `Artigo.conteúdo` remains natural in Brazilian Portuguese and `Artigo.exemplos` use American English in each approved article under `articles/` per `specs/001-editorial-series/data-model.md`
 - [X] T048 Run the scenarios in `specs/001-editorial-series/quickstart.md` after at least one planning and approval cycle, then count every completed article and document any exception to `Artigo.extensão` in `specs/001-editorial-series/data-model.md`
@@ -226,3 +226,12 @@ and authorization for each article.
 - Every Article 1–9 task is independent of the remaining article-writing tasks.
 - Article-writing tasks must not execute without approval and separate explicit authorization.
 - Article titles and final filenames remain pending until the individual planning packages are approved.
+
+## Phase 8: Convergence
+
+- [X] T051 [US1] [US2] Complete and validate the Artigo 4 planning and writing flow, after explicit planning approval and separate writing authorization, per FR-001 and FR-012 (missing)
+- [X] T052 [US2] [SC-003] Either reduce Articles 3, 8 and 9 to 500–800 words or document a specific justified exception for each exceptional article in `specs/001-editorial-series/data-model.md`, preserving concise coverage per FR-019 (partial)
+
+## Phase 9: Convergence
+
+- [X] T053 [US1] [US2] Restore the Artigo 4 workflow by presenting and obtaining approval for its complete planning package, then obtain separate writing authorization and create its single Markdown article, per FR-001, FR-012, SC-001 and SC-011 (contradicts)

@@ -12,6 +12,9 @@ Cada artigo aprovado DEVE existir em um único arquivo Markdown localizado em `a
 - Nenhuma explicação ou exemplo duplicado desnecessariamente dentro da série.
 - Exemplos claros, contextualizados e em blocos destacados separados; incluir tradução ou paráfrase natural em português sempre que isso ajudar a compreensão.
 - Idioms devem vir acompanhados de significado explicado em português; incluir links para artigos relacionados quando forem relevantes.
+- Sempre que possível, registrar a pronúncia de palavras ou expressões por IPA ou descrição aproximada acessível ao leitor.
+- Apresentar cada exemplo inglês em bloco Markdown separado, seguido de tradução ou paráfrase em português em uma linha própria.
+- Em artigos concluídos, adicionar links internos relevantes para aprofundamento em temas complementares da série.
 
 ## Convenção de nome
 

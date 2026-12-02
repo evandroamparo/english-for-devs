@@ -60,10 +60,23 @@ Mudanças substanciais retornam o planejamento a `rascunho` e exigem nova aprova
 - **Exemplos**: inglês americano.
 - **Extensão**: 500–800 palavras como preferência.
 - **Metadados aprovados**: referência ao conjunto definido no planejamento.
+- **Padronização editorial**: exemplos em blocos destacados separados, com paráfrase em português e pronúncia IPA ou descrição aproximada sempre que possível.
 - **Arquivo**: um único arquivo Markdown.
 - **Condição de criação**: o artigo só pode existir após aprovação do planejamento correspondente.
 
 **Regra:** mudanças substanciais ao planejamento aprovado exigem nova aprovação antes da redação.
+
+**Exceções documentadas de extensão:**
+
+- **Artigo 3:** excepcionalmente acima de 800 palavras por precisar distinguir e exemplificar
+  várias expressões conversacionais e profissionais sem simplificações enganosas. A cobertura
+  permanece concisa, contextualizada e limitada às formas prioritárias da pauta.
+- **Artigo 8:** excepcionalmente acima de 800 palavras por precisar separar contrações,
+  escrita informal e reduções fonéticas sem apresentar formas fonéticas como ortografia formal.
+  Exemplos e explicações são mantidos específicos e não redundantes.
+- **Artigo 9:** excepcionalmente acima de 800 palavras por exigir contrastes fonéticos,
+  grafia versus pronúncia, falsos familiares e os pares obrigatórios sem generalizar sobre todos
+  os brasileiros. A cobertura continua limitada às dificuldades verificáveis da pauta.
 
 ## Arquivo do artigo
 

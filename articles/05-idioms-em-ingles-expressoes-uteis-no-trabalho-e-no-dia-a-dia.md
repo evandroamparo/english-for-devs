@@ -19,17 +19,39 @@ Neste artigo, vamos conhecer 11 idioms frequentes em reuniões, pedidos de atual
 
 ## O que torna um idiom difícil de traduzir
 
-Um idiom não ganha sentido pela soma das palavras. `Piece of cake` não descreve um bolo: diz que algo é fácil. Veja: `The migration was a piece of cake after we updated the scripts.`
+Um idiom não ganha sentido pela soma das palavras. `Piece of cake` não descreve um bolo: diz que algo é fácil. Veja:
+
+> `The migration was a piece of cake after we updated the scripts.`
+> /ðə maɪˈɡreɪʃən wəz ə pis əv keɪk ˈæftər wi ˈʌpdeɪtɪd ðə skrɪpts/
+> (A migração foi moleza depois que atualizamos os scripts.)
 
 Em português, o sentido pode parecer próximo sem ser uma tradução fixa. Por isso, pergunte qual situação o idiom descreve e que tom cria.
 
 ## Idioms sobre prioridade e progresso
 
-Em planejamento, `low-hanging fruit` representa uma solução simples e rápida, especialmente quando há benefícios claros. `Let's fix the broken links first; that's low-hanging fruit before the redesign.` A expressão costuma recomendar uma escolha prática, mas não significa que toda tarefa fácil seja importante.
+Em planejamento, `low-hanging fruit` representa uma solução simples e rápida, especialmente quando há benefícios claros.
 
-Quando uma atividade precisa continuar avançando, use `keep the ball rolling`: `I'll send the specs, and you keep the ball rolling with the review.` Ela pode indicar tanto continuidade quanto uma ordem amigável.
+> `Let's fix the broken links first; that's low-hanging fruit before the redesign.`
+> /lɛts fɪks ðə ˈbroʊkən lɪŋks fərst; ðæts loʊ ˈhæŋɪŋ frut bəˈfɔːr ðə riːdəˈzaɪn/
+> (Vamos corrigir os links quebrados primeiro; isso é uma solução fácil antes da reformulação.)
 
-Para encerrar uma tarefa ou reunião, `call it a day` significa parar por agora: `We solved the release issue. Let's call it a day.` É um encerramento temporário, não desistência.
+A expressão costuma recomendar uma escolha prática, mas não significa que toda tarefa fácil seja importante.
+
+Quando uma atividade precisa continuar avançando, use `keep the ball rolling`:
+
+> `I'll send the specs, and you keep the ball rolling with the review.`
+> /aɪl sɛnd ðə spɛks, ənd ju kip ðə bɔːl ˈroʊlɪŋ wɪð ðə rɪˈvjuː/
+> (Eu envio as especificações e você mantém o trabalho avançando com a revisão.)
+
+Ela pode indicar tanto continuidade quanto uma ordem amigável.
+
+Para encerrar uma tarefa ou reunião, `call it a day` significa parar por agora:
+
+> `We solved the release issue. Let's call it a day.`
+> /wi sɑːlvd ðə rɪˈlis ˈɪʃuː; lɛts kɔːl ɪt ə deɪ/
+> (Resolvemos o problema da publicação. Podemos parar por hoje.)
+
+É um encerramento temporário, não desistência.
 
 ## Quando algo acontece de surpresa
 
@@ -74,3 +96,5 @@ Antes de usar uma expressão, faça quatro verificações: ela é adequada ao to
 - Vai aconselhar alguém a desacelerar ou se despedir? Use `take it easy`.
 
 Idioms não substituem vocabulário claro. Eles acrescentam tom e intenção. Escolha alguns poucos, observe como pessoas nativas os usam e repita apenas aqueles que fazem sentido no seu contexto. A fluência vem menos de conhecer muitos idioms e mais de usar com precisão os que você já conhece.
+
+Para ampliar expressões relacionadas, veja [Expressões em inglês para conversar naturalmente](./03-expressoes-em-ingles-que-deixam-conversas-mais-naturais.md), [Pequenas palavras com grandes diferenças](./06-pequenas-palavras-como-nuances-em-ingles-mudam-o-sentido.md) e [Palavras que parecem iguais em inglês](./01-palavras-em-ingles-que-parecem-iguais-mas-tem-significados-diferentes.md).
