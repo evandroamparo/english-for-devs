@@ -19,58 +19,168 @@ Este artigo mostra dez contrastes úteis no trabalho e no dia a dia. A ideia nã
 
 ## Por que uma palavra pequena pode mudar tudo
 
-Compare: `We used the backup server instead of the main server.` A frase descreve uma substituição. Já `We used the backup server rather than changing the main server.` compara opções.
+Compare duas decisões sobre o servidor:
 
-Antes de escolher uma palavra, pergunte o que a frase precisa comunicar: contraste, causa, tempo, escolha ou continuidade.
+> `We used the backup server instead of the main server.`
+
+(Usamos o servidor de backup no lugar do servidor principal.)
+
+> `We used the backup server rather than changing the main server.`
+
+(Usamos o servidor de backup em vez de alterar o servidor principal.)
+
+Na primeira, um servidor substitui o outro; na segunda, comparamos duas opções. Escolha a palavra conforme a relação que quer expressar: contraste, causa, tempo ou continuidade.
 
 ## Contraste e substituição
 
-`Instead of` introduz uma alternativa a algo que poderia acontecer: `I joined the meeting instead of reviewing the code.` Nesse caso, uma ação substituiu a outra.
+`Instead of` destaca uma substituição; `rather than` põe alternativas em contraste, como nos exemplos acima. Já `would rather` expressa preferência:
 
-`Rather than` compara alternativas e aparece antes de infinitivos ou ações: `I sent an email rather than starting a call.` Também pode indicar preferência em contextos mais formais: `I'd rather wait for the test results.`
+> `I'd rather wait for the test results.`
 
-Use `instead of` para uma troca e `rather than` para preferência ou contraste.
+(Prefiro esperar pelos resultados dos testes.)
+
+`Would rather` é uma construção relacionada, mas diferente de `rather than`.
 
 ## Tempo e frequência
 
-`Over time` significa “com o passar do tempo”: `The system became more reliable over time.` Ele descreve uma mudança gradual.
+`Over time` significa “com o passar do tempo” e descreve uma mudança gradual:
 
-`Overtime` significa horas extras ou tempo adicional em uma partida: `The team worked overtime to fix the incident.`
+> `The system became more reliable over time.`
+
+(O sistema ficou mais confiável com o passar do tempo.)
+
+`Overtime` significa “horas extras” no trabalho ou “prorrogação” em uma partida:
+
+> `The team worked overtime to fix the incident.`
+
+(A equipe fez horas extras para resolver o incidente.)
 
 ## Causa e razão
 
-`Because` costuma ser a opção mais direta: `We postponed the release because the tests failed.`
+`Because` costuma ser a forma mais direta de apresentar uma causa:
 
-`Since` pode combinar causa e uma informação conhecida: `Since the API is unavailable, we cannot run the integration test.` `As` soa útil em textos iniciais: `As the traffic increased, the system started to slow down.`
+> `We postponed the release because the tests failed.`
 
-Em mensagens curtas, `because` costuma ser a escolha mais clara. `As` e `since` funcionam melhor quando a causa já é parte do contexto.
+(Adiamos o lançamento porque os testes falharam.)
 
-`Due to` costuma acompanhar um substantivo: `The delay was due to a network outage.` `Because of` introduz uma situação: `We changed the plan because of the outage.`
+`Since` e `as` também podem introduzir uma causa, especialmente quando ela já está clara no contexto:
+
+> `Since the API is unavailable, we cannot run the integration test.`
+
+(Como a API está indisponível, não podemos executar o teste de integração.)
+
+> `As the API had reached its limit, we postponed the test.`
+
+(Como a API havia atingido o limite, adiamos o teste.)
+
+Em mensagens curtas, `because` costuma ser mais claro. `As` também pode indicar simultaneidade; o contexto ajuda a evitar ambiguidade.
+
+`Due to` e `because of` são seguidos por um substantivo ou por um grupo de palavras com função de substantivo. Em geral, `due to` soa um pouco mais formal; `because of` costuma ser mais direto:
+
+> `The release was delayed due to a network outage.`
+
+(A publicação atrasou por causa de uma falha na rede.)
+
+> `We changed the plan because of the outage.`
+
+(Mudamos o plano por causa da falha.)
 
 ## Mais, além e mais adiante
 
-`Further` expressa aprofundamento ou distância adicional: `We discussed the issue further.` `More` indica quantidade: `We need more test coverage.`
+`Further` pode indicar aprofundamento ou uma etapa adicional:
 
-Use `further` para continuar uma discussão ou dar uma etapa adicional. Use `more` para adicionar quantidade.
+> `We discussed the issue further.`
+
+(Conversamos mais sobre o problema.)
+
+`More` indica quantidade:
+
+> `We need more test coverage.`
+
+(Precisamos de mais cobertura de testes.)
 
 ## Rapidez sem redundância
 
-`Quick` descreve duração curta: `We had a quick review before the release.` `Fast` descreve velocidade: `The backup server responded fast.`
+`Quick` costuma descrever algo que leva pouco tempo; `fast` destaca velocidade e pode funcionar como adjetivo ou advérbio:
+
+> `We had a quick review before the release.`
+
+(Fizemos uma revisão rápida antes da publicação.)
+
+> `The backup server responded fast.`
+
+(O servidor de backup respondeu rapidamente.)
 
 ## Perguntas, escolhas e negativas
 
-Use `what` para uma identificação aberta: `What broke the deployment?` Use `which` quando o contexto oferece opções: `Which deployment failed: staging or production?`
+Use `what` para uma pergunta aberta, sem um conjunto definido de opções:
 
-`If` apresenta uma condição incerta: `If the tests pass, we will release the update.` `Whether` pode expressar uma escolha ou uma pergunta indireta: `I don't know whether the tests will pass.` Ele também permite uma construção formal: `Whether we release today or tomorrow depends on the results.`
+> `What broke the deployment?`
 
-Em negativas, `nor` continua uma negação: `The server did not respond, nor did the backup.` `Neither` indica exclusão: `Neither option is safe.`
+(O que causou a falha na implantação?)
+
+Use `which` quando o contexto apresenta opções:
+
+> `Which deployment failed: staging or production?`
+
+(Qual implantação falhou: a de homologação ou a de produção?)
+
+`If` introduz uma condição:
+
+> `If the tests pass, we will release the update.`
+
+(Se os testes passarem, vamos publicar a atualização.)
+
+`Whether` pode aparecer em uma pergunta indireta ou para apresentar alternativas:
+
+> `I don't know whether the tests will pass.`
+
+(Não sei se os testes vão passar.)
+
+> `Whether we release today or tomorrow depends on the results.`
+
+(A decisão de publicar hoje ou amanhã depende dos resultados.)
+
+Em `whether`, o som de `th` é sonoro (/ð/), parecido com o início de `this`.
+
+Em uma frase negativa, `nor` acrescenta outra informação negativa:
+
+> `The server did not respond, nor did the backup.`
+
+(O servidor não respondeu, e o backup também não.)
+
+`Neither` indica que nenhuma das opções se aplica:
+
+> `Neither option is safe.`
+
+(Nenhuma das opções é segura.)
 
 ## Ainda, já e até agora
 
-`Already` indica que algo aconteceu antes do esperado: `The build already finished.` `Yet` aparece em perguntas ou negativas para perguntar se algo aconteceu até o momento: `Has the build finished yet?` `The build hasn't finished yet.`
+`Already` indica que algo já aconteceu ou foi concluído, muitas vezes antes do esperado:
 
-`Still` indica que uma situação continua: `The build is still running.` Ela também pode contrastar com uma expectativa: `The build is still running after two hours.`
+> `The build has already finished.`
 
-Assim, `already` destaca antecipação, `yet` espera uma mudança até agora e `still` mostra continuidade.
+(A compilação já terminou.)
 
-Pequenas palavras não são detalhes decorativos. Elas informam como uma ação se relaciona com outra, como uma causa é apresentada e se uma situação continua ou acabou de mudar. Ler frases lado a lado ajuda mais do que memorizar traduções únicas.
+`Yet` aparece em perguntas ou negativas para saber se algo aconteceu até aquele momento:
+
+> `Has the build finished yet?`
+
+(A compilação já terminou?)
+
+> `The build hasn't finished yet.`
+
+(A compilação ainda não terminou.)
+
+`Still` mostra que uma situação continua:
+
+> `The build is still running after two hours.`
+
+(A compilação ainda está em execução depois de duas horas.)
+
+Assim, `already` destaca que algo já ocorreu, `yet` pergunta ou nega se ocorreu até agora e `still` mostra continuidade.
+
+Pequenas palavras mostram como ações e ideias se relacionam. Compare frases em contexto em vez de memorizar traduções únicas.
+
+Para comparar outras escolhas de vocabulário, leia [Qual palavra usar em inglês no dia a dia](./02-qual-palavra-usar-em-ingles-no-dia-a-dia.md) e [Palavras em inglês que parecem iguais, mas têm significados diferentes](./01-palavras-em-ingles-que-parecem-iguais-mas-tem-significados-diferentes.md).

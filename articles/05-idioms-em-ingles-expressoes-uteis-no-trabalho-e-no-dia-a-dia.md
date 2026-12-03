@@ -22,8 +22,8 @@ Neste artigo, vamos conhecer 11 idioms frequentes em reuniões, pedidos de atual
 Um idiom não ganha sentido pela soma das palavras. `Piece of cake` não descreve um bolo: diz que algo é fácil. Veja:
 
 > `The migration was a piece of cake after we updated the scripts.`
-> /ðə maɪˈɡreɪʃən wəz ə pis əv keɪk ˈæftər wi ˈʌpdeɪtɪd ðə skrɪpts/
-> (A migração foi moleza depois que atualizamos os scripts.)
+
+(A migração foi moleza depois que atualizamos os scripts.)
 
 Em português, o sentido pode parecer próximo sem ser uma tradução fixa. Por isso, pergunte qual situação o idiom descreve e que tom cria.
 
@@ -32,50 +32,82 @@ Em português, o sentido pode parecer próximo sem ser uma tradução fixa. Por 
 Em planejamento, `low-hanging fruit` representa uma solução simples e rápida, especialmente quando há benefícios claros.
 
 > `Let's fix the broken links first; that's low-hanging fruit before the redesign.`
-> /lɛts fɪks ðə ˈbroʊkən lɪŋks fərst; ðæts loʊ ˈhæŋɪŋ frut bəˈfɔːr ðə riːdəˈzaɪn/
-> (Vamos corrigir os links quebrados primeiro; isso é uma solução fácil antes da reformulação.)
+
+(Vamos corrigir os links quebrados primeiro; isso é uma solução fácil antes da reformulação.)
 
 A expressão costuma recomendar uma escolha prática, mas não significa que toda tarefa fácil seja importante.
 
 Quando uma atividade precisa continuar avançando, use `keep the ball rolling`:
 
 > `I'll send the specs, and you keep the ball rolling with the review.`
-> /aɪl sɛnd ðə spɛks, ənd ju kip ðə bɔːl ˈroʊlɪŋ wɪð ðə rɪˈvjuː/
-> (Eu envio as especificações e você mantém o trabalho avançando com a revisão.)
+
+(Eu envio as especificações e você mantém o trabalho avançando com a revisão.)
 
 Ela pode indicar tanto continuidade quanto uma ordem amigável.
 
 Para encerrar uma tarefa ou reunião, `call it a day` significa parar por agora:
 
 > `We solved the release issue. Let's call it a day.`
-> /wi sɑːlvd ðə rɪˈlis ˈɪʃuː; lɛts kɔːl ɪt ə deɪ/
-> (Resolvemos o problema da publicação. Podemos parar por hoje.)
+
+(Resolvemos o problema da publicação. Podemos parar por hoje.)
 
 É um encerramento temporário, não desistência.
 
 ## Quando algo acontece de surpresa
 
-`Out of the blue` descreve algo inesperado: `Out of the blue, the client asked for a demo tomorrow.` A expressão pode parecer dramática em frases simples, mas é natural para mudanças súbitas.
+`Out of the blue` descreve algo inesperado:
 
-Já `in the first place` pergunta pelo motivo de uma decisão anterior: `Why did we use that library in the first place?` `Out of the blue` aponta para o momento inesperado; `in the first place` questiona a decisão inicial.
+> `Out of the blue, the client asked for a demo tomorrow.`
+
+(Do nada, o cliente pediu uma demonstração para amanhã.) A expressão pode parecer dramática em frases simples, mas é natural para mudanças súbitas.
+
+Já `in the first place` pergunta pelo motivo de uma decisão anterior:
+
+> `Why did we use that library in the first place?`
+
+(Por que usamos essa biblioteca em primeiro lugar?) `Out of the blue` aponta para o momento inesperado; `in the first place` questiona a decisão inicial.
 
 ## Decisões, pressão e compromissos
 
-Quando uma escolha se torna inevitável, use `when push comes to shove`: `When push comes to shove, we should ship the stable build.` A expressão descreve o momento em que uma pessoa precisa decidir ou agir, não a pressão em si.
+Quando uma escolha se torna inevitável, use `when push comes to shove`:
 
-Para pedir uma decisão, use `make up your mind` com contexto: `Can you make up your mind before the meeting?`
+> `When push comes to shove, we should ship the stable build.`
+
+(Quando a situação apertar, devemos publicar a versão estável.) A expressão descreve o momento em que uma pessoa precisa decidir ou agir, não a pressão em si.
+
+Para pedir que alguém decida, use `make up your mind`:
+
+> `Can you make up your mind before the meeting?`
+
+(Você consegue se decidir antes da reunião?)
 
 ## Como elogiar, reagir e avaliar algo
 
-`One of a kind` elogia algo ou alguém por ser único: `That design is one of a kind.` O sentido pode ser positivo ou neutro.
+`One of a kind` elogia algo ou alguém por ser único:
 
-Quando algo recebe atenção exagerada, `big deal` pode ser neutro ou sarcástico: `Missing a single build is not a big deal.` O tom da voz é importante. Entre amigos, pode suavizar um problema; em uma conversa séria, pode minimizar uma preocupação legítima.
+> `That design is one of a kind.`
 
-Por sua vez, `piece of cake` diz que uma tarefa é fácil: `After this tutorial, unit tests are a piece of cake.` Evite usá-lo antes de uma tarefa difícil, pois pode diminuir o esforço de outra pessoa.
+(Esse design é único.) O sentido pode ser positivo ou neutro.
+
+Quando algo recebe atenção exagerada, `big deal` pode ser neutro ou sarcástico:
+
+> `Missing a single build is not a big deal.`
+
+(Perder um único build não é um grande problema.) O tom da voz é importante. Entre amigos, pode suavizar um problema; em uma conversa séria, pode minimizar uma preocupação legítima.
+
+Por sua vez, `piece of cake` diz que uma tarefa é fácil:
+
+> `After this tutorial, unit tests are a piece of cake.`
+
+(Depois deste tutorial, testes unitários são moleza.) Evite usá-lo antes de uma tarefa difícil, pois pode diminuir o esforço de outra pessoa.
 
 ## Como usar idioms sem exagerar
 
-`Take it easy` pode ser um conselho para relaxar ou uma forma casual de despedida: `Take it easy. We'll fix the bug tomorrow.` Em alguns contextos, também serve para dizer que você não deve trabalhar demais.
+`Take it easy` pode ser um conselho para relaxar ou uma forma casual de despedida:
+
+> `Take it easy. We'll fix the bug tomorrow.`
+
+(Vai com calma. Vamos corrigir o bug amanhã.) Em alguns contextos, também serve para dizer que você não deve trabalhar demais.
 
 Use um idiom quando ele torne a mensagem mais clara ou natural, não apenas mais “avançada”. Em documentação técnica, um termo direto costuma ser mais seguro.
 

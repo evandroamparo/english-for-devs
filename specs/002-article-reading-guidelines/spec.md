@@ -51,7 +51,6 @@ destacado.
    português que esclarece o sentido pretendido.
 2. **Given** o artigo exemplifica uma expressão idiomática, **When** o leitor lê o exemplo,
    **Then** o contexto deixa claro como e em que situação a expressão é usada.
-
 ---
 
 ### User Story 3 - Aprofundar um tema relacionado (Priority: P2)
@@ -106,6 +105,8 @@ individuais de pronúncia não intuitiva, sem transcrição de frases ou express
   orientação deve ser omitida em vez de adicionar IPA sem benefício claro.
 - Uma expressão citada para discussão não deve receber IPA como unidade; quando aplicável, a
   orientação fica restrita à palavra individual que apresenta dificuldade.
+- O percentual de compreensão de idioms é uma métrica posterior; sua avaliação não faz parte
+  da revisão editorial definida nesta feature.
 
 ## Requirements *(mandatory)*
 
@@ -130,7 +131,6 @@ individuais de pronúncia não intuitiva, sem transcrição de frases ou express
 - **FR-008**: O artigo MUST NOT apresentar IPA ou outra transcrição de pronúncia para frases
   inteiras ou expressões completas; palavras cuja pronúncia seja intuitiva não devem receber
   indicação desnecessária.
-
 ### Key Entities
 
 - **Artigo**: Conteúdo editorial da série, com explicações, exemplos e referências a outros
@@ -155,8 +155,10 @@ individuais de pronúncia não intuitiva, sem transcrição de frases ou express
 - **SC-004**: 100% das orientações de pronúncia cobrem somente palavras individuais não
   intuitivas para falantes de português, e nenhuma cobre uma frase inteira ou expressão
   completa.
-- **SC-005**: Em uma revisão de leitores iniciantes, pelo menos 90% conseguem explicar o
-  sentido e identificar o contexto de uso das expressões idiomáticas apresentadas.
+- **SC-005 (métrica posterior)**: Em avaliações futuras de artigos com idioms, pelo menos 90%
+  dos leitores iniciantes participantes devem conseguir explicar o sentido e identificar o
+  contexto de uso das expressões. A definição da amostra e do método de avaliação fica para o
+  planejamento dessa métrica e não é requisito de implementação desta feature.
 
 ## Assumptions
 
@@ -169,3 +171,5 @@ individuais de pronúncia não intuitiva, sem transcrição de frases ou express
   criar links provisórios para pautas futuras.
 - Os padrões são aplicados aos novos artigos e aos artigos existentes quando forem revisados;
   esta especificação não exige uma revisão retroativa em lote.
+- O percentual de compreensão por leitores é uma métrica de resultado posterior, separada do
+  procedimento editorial e sem efeito automático sobre a autorização para alterar artigos.

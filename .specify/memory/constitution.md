@@ -1,11 +1,9 @@
 <!--
 Sync Impact Report:
-- Version change: template placeholder -> 1.0.0
-- Modified principles: none (initial project constitution)
-- Added sections: I. Língua e Naturalidade; II. Tom Editorial; III. Inglês e Contexto;
-  IV. Qualidade Linguística; V. Concisão e Precisão; VI. SEO e Estrutura;
-  VII. Identidade da Série; VIII. Imagens e Aprovação; IX. Produção Sequencial;
-  X. Consistência da Série; Padrões Editoriais; Fluxo de Produção
+- Version change: 1.0.0 -> 1.1.0
+- Modified principles: none
+- Added standards: examples in separate highlighted paragraphs; idiom meaning and contextualized examples; relevant links to published articles; selective pronunciation guidance for individual non-intuitive words only
+- Added sections: none
 - Removed sections: none
 - Follow-up TODOs: none
 -->
@@ -75,6 +73,17 @@ consistentes ao longo de toda a série de nove artigos.
 ## Padrões Editoriais
 
 - Cada artigo deve apresentar exemplos contextualizados e aplicáveis a situações reais.
+- Cada exemplo em inglês DEVE aparecer em um parágrafo próprio e destacado, separado da
+  explicação, com contexto suficiente para esclarecer o uso.
+- Quando um artigo apresentar uma expressão idiomática, seu sentido DEVE ser explicado em
+  português por tradução natural ou explicação equivalente, acompanhado de exemplo
+  contextualizado e destacado.
+- Quando houver artigos publicados e pertinentes, o artigo DEVE incluir links relacionados
+  que apontem para destinos existentes e aprovados. Links irrelevantes, inventados ou para
+  pautas não aprovadas NÃO DEVEM ser incluídos.
+- Orientações de pronúncia DEVEM ser seletivas: somente para palavras individuais citadas em
+  exemplos cuja pronúncia não seja intuitiva para falantes de português. Podem usar IPA ou
+  aproximação compreensível; frases inteiras e expressões completas NÃO DEVEM ser transcritas.
 - O texto deve explicar o uso relevante sem confundir precisão técnica com formalismo acadêmico.
 - Títulos, subtítulos e metadados devem ser coerentes entre si e com o tema aprovado.
 - Decisões sobre extensão, imagens e prioridade de assuntos devem respeitar o objetivo editorial.
@@ -102,4 +111,4 @@ documentação da mudança e atualização da versão.
 - Toda revisão deve atualizar `Version`, `Last Amended` e o relatório de impacto da alteração.
 - A conformidade deve ser revisada em cada planejamento e antes da publicação de cada artigo.
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-28 | **Last Amended**: 2026-11-28
+**Version**: 1.1.0 | **Ratified**: 2026-11-28 | **Last Amended**: 2026-12-03
